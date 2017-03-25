@@ -1,3 +1,4 @@
+![](https://cloud.githubusercontent.com/assets/26486146/24177219/60beea14-0e77-11e7-9600-91ca7fef7df3.png)
 Welcome to the espclock wiki!
 
 
