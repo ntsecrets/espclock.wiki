@@ -20,8 +20,10 @@ This clock uses the GPIO pins on the ESP8266-01 module to connect to 2 Adafruit 
 
 
 Schematic:
+
 ![schematic](https://cloud.githubusercontent.com/assets/26486146/24323873/a44b2bf2-1152-11e7-837a-2de77dcc0d78.png)
 
 
 Admin Page:
+
 ![](https://cloud.githubusercontent.com/assets/26486146/24324106/7eabbf20-1156-11e7-8fe5-c844fc03c1ca.PNG)
