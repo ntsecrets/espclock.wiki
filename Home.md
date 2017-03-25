@@ -15,6 +15,6 @@ Here are some features:
 * Dim the display for night time
 
 
-Schematic: https://cloud.githubusercontent.com/assets/26486146/24323873/a44b2bf2-1152-11e7-837a-2de77dcc0d78.png
+Schematic: ![]((https://cloud.githubusercontent.com/assets/26486146/24323873/a44b2bf2-1152-11e7-837a-2de77dcc0d78.png)
 
 This clock uses the GPIO pins on the ESP8266-01 module to connect to 2 Adafruit 7 segment display backpacks.  A momentary ON switch is also used to put the clock into program mode.  A basic schematic includes a 3.3v regulator, the ESP8266, the two displays and the button.  The clock can run off of 5v.  
