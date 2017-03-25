@@ -24,4 +24,3 @@ Schematic:
 
 
 Admin Page:
-![](https://cloud.githubusercontent.com/assets/26486146/24324074/ee6a5084-1155-11e7-94cc-d488b80fdb99.PNG)
