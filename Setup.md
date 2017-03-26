@@ -3,7 +3,7 @@ Quick Setup:
 Network Setup:
 Out of the box it will load defaults and go into AP mode.  To force AP mode, press the SETUP button within 5 seconds of power on and it will display AP followed by the ID and IP Address.  
 
-On any computer or phone, connect to the network named ESP-CLOCK-XXXXX where XXXXX is the unique ID for your clock.  It is the same ID shown on the display.  Once you connect, go to http://192.168.4.1 and the admin page will load.
+On any computer or phone, connect to the network named ESP-CLOCK-XXXXX where XXXXX is the unique ID for your clock.  It is the same ID shown on the display.  The password is 12345678.  Once you connect, go to http://192.168.4.1 and the admin page will load.
 
 On the admin page, fill in the SSID field with your wifi network name and the PSK field with the password.  If no password, leave blank.  Note the password has a max limit of 64 characters.  While you're there, you can fill in the clock name, in case you have more than one so you can identify the clock. Check off Update Wifi Config and click Update at the bottom.  The page may appear to hang, but you should see your device connect to the wifi network, show the IP it got and then the time. 
 
