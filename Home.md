@@ -16,6 +16,8 @@ Here are some features:
 * Displays signal strength, last sync, first sync times
 * Dim the display for night time
 * Can run off of a standard USB Charger power supply
+* Can change between 12 and 24 hour mode
+* Supports 2 ntp servers
 
 
 This clock uses the GPIO pins on the ESP8266-01 module to connect to 2 Adafruit 7 segment display backpacks.  A momentary ON switch is also used to put the clock into program mode.  A basic schematic includes a 3.3v regulator, the ESP8266, the two displays and the button.  The clock can use a 5v input such as a USB charger.
