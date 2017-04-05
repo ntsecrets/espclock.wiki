@@ -17,7 +17,6 @@ Here are some features:
 * Dim the display for night time
 * Can run off of a standard USB Charger power supply
 * Can change between 12 and 24 hour mode
-* Supports 2 ntp servers
 
 
 This clock uses the GPIO pins on the ESP8266-01 module to connect to 2 Adafruit 7 segment display backpacks.  A momentary ON switch is also used to put the clock into program mode.  A basic schematic includes a 3.3v regulator, the ESP8266, the two displays and the button.  The clock can use a 5v input such as a USB charger.
@@ -25,7 +24,7 @@ This clock uses the GPIO pins on the ESP8266-01 module to connect to 2 Adafruit 
 Special Thanks to:
 <a href="http://www.buxtronix.net/2015/12/esp8266-based-ntp-clock.html">Ben Buxton</a> for his original design and code.<br>
 <a href="https://github.com/PaulStoffregen/Time">Paul Stoffregen</a> for his Time Library. <br>
-<a href="https://github.com/esp8266/Arduino/blob/master/tools/sdk/lwip/src/core/sntp.c">Simon Goldschmidt</a> for his SNTP code.<br>
+Ewald Kendziorra - www.kendziorra.nl for his NTP code that actually gives milliseconds!<br>
 <a href="https://en.wikipedia.org/wiki/William_F._Baker_(television)">Dr. William F. Baker</a> for his inspiration for a high precision time piece. <br>
 
 Schematic:
