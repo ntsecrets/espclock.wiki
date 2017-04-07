@@ -2,6 +2,7 @@
 
 Welcome to the espclock wiki!
 
+[Buy It Now](http://www.ebay.com/sch/espclock/m.html?_nkw=&_armrs=1&_ipg=&_from=)
 
 Here are some features:
 
