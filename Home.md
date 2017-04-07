@@ -2,7 +2,7 @@
 
 Welcome to the espclock wiki!
 
-[Buy It Now](http://www.ebay.com/sch/espclock/m.html?_nkw=&_armrs=1&_ipg=&_from=)
+[Buy It Now! The Blue Model:](http://www.ebay.com/itm/NTP-Clock-/201883081034)
 
 Here are some features:
 
@@ -11,7 +11,7 @@ Here are some features:
 * WPA2 Security
 * Easy setup up: Press the setup button within 5 seconds of power-on to force into AP mode.  Connect to ESP-CLOCK-XXXXX and go to http://192.168.4.1 to configure Wifi settings
 * Password protected: Unique to each ESP card, displayed on power on
-* Frimware updates:  Can be updated by user remotely
+* Firmware updates:  Can be updated by user remotely
 * Fine adjust: Can tune clock by seconds
 * Customization for NTP Server and sync interval (minimum of 60 seconds)
 * Displays signal strength, last sync, first sync times
