@@ -3,6 +3,7 @@
 Welcome to the espclock wiki!
 
 [Buy It Now! The Blue Model](http://www.ebay.com/itm/NTP-Clock-/201883081034)
+
 [Buy It Now! The White / Clear Model](http://www.ebay.com/itm/-/201883606416)
 
 Here are some features:
