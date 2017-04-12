@@ -10,7 +10,7 @@ On the admin page, fill in the SSID field with your wifi network name and the PS
 Configuring time zone and source:
 Once the clock is on the network, you can connect to it via its IP address.  It will show the address on startup or if you press the SETUP button (only once per power cycle!).  Connect to your wifi network and enter in the address in your browser.  
 
-The username is "admin" and the password is the clock ID shown on startup, usually in the format of 1dF1D0. 
+The username is "admin" and the password is the 5 or 6 digit clock ID in all lowercase shown on startup, usually in the format of 1df1d0 or 61a90. 
 
 You can specify the DNS name or IP of any NTP time server and the interval to sync with.  A good interval is 10 minutes which is 600 seconds.  0.north-america.pool.ntp.org is a good host to use if you are in North America.  These values take effect immediately.  If you change the interval, you may notice that the clock displays dashes while it re-syncs the time.  A small dot will appear next to the minutes digit when the clock is syncing. 
 
