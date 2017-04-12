@@ -12,7 +12,7 @@ Once the clock is on the network, you can connect to it via its IP address.  It 
 
 The username is "admin" and the password is the 5 or 6 digit clock ID in all lowercase shown on startup, usually in the format of 1df1d0 or 61a90. 
 
-You can specify the DNS name or IP of any NTP time server and the interval to sync with.  A good interval is 10 minutes which is 600 seconds.  0.north-america.pool.ntp.org is a good host to use if you are in North America.  These values take effect immediately.  If you change the interval, you may notice that the clock displays dashes while it re-syncs the time.  A small dot will appear next to the minutes digit when the clock is syncing. 
+You can specify the DNS name or IP of any NTP time server and the interval to sync with.  A good interval is 10 minutes which is 600 seconds.  0.espclock.pool.ntp.org is the default.  These values take effect immediately.  If you change the interval, you may notice that the clock displays dashes while it re-syncs the time.  A small dot will appear next to the minutes digit when the clock is syncing. 
 
 Time Zone:
 There are two sections to configure for the time zone, one for Daylight Savings (DST) and Standard (STD) time.  Here you can put in the zone abbreviation and offset along with the start or end time.  These settings won't take effect until you reset the clock (power cycle it). 
