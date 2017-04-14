@@ -1,4 +1,4 @@
-The current firmware is available here: [Latest Firmware](https://github.com/ntsecrets/espclock/blob/master/esp8266-ledclock_v5/esp8266-ledclock_v5.ino.generic.bin)
+The current firmware is available here: [Latest Firmware](https://github.com/ntsecrets/espclock/raw/master/esp8266-ledclock_v5/esp8266-ledclock_v5.ino.generic.bin)
 
 To upload new firmware, enter in the browser IP followed by /fwupload
 
