@@ -11,3 +11,4 @@ There are several reasons why this can happen, so here is what to check:
 * Did you enter in the right wifi network name AND password?  Remember, both are case-sensitive. If you're not sure, try it again by pressing the button on the back right after you power the clock on.
 * Is your internet working?
 * Is your clock close enough to the access point?  You can move it closer to see if it helps.  If it does start to work, the web interface shows signal strength. The lower the number the better. 
+* Did you enter in a NTP host that doesn't work, or doesn't resolve?  
