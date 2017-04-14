@@ -5,6 +5,7 @@ Don't panic.  There are some tricks to doing this.  Some devices don't like conn
 * Use a mobile phone or tablet instead:  And if the device doesn't stick to the clock long enough to configure it, you can just forget / delete your existing network from the device and then add it back in when you're done. 
 * If it refuses to connect at all, you can also try power cycling the clock
 * Is there a lot of interference?  If there are a lot of wifi networks around, it can make it harder to connect.  You can try moving it to somewhere where there aren't as many networks to set it up and move it back after you enter in the network information.
+* Try a different power adapter.  Some cheaper adapters may introduce a lot of noise which can cause issues with the ESP8266.
 
 # I configured it but all it shows is dashes
 There are several reasons why this can happen, so here is what to check:
