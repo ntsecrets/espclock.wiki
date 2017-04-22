@@ -17,4 +17,8 @@ You can specify the DNS name or IP of any NTP time server and the interval to sy
 Time Zone:
 There are two sections to configure for the time zone, one for Daylight Savings (DST) and Standard (STD) time.  Here you can put in the zone abbreviation and offset along with the start or end time.  These settings won't take effect until you reset the clock (power cycle it). 
 
+Other Settings:
+* 12 Hr: Put the clock in 12 hour display mode
+* Sync Indicator: Normally the dot between the minutes and seconds flashes on sync and stays on when not synced.  You can invert this behavior by checking off this option. 
+
 
