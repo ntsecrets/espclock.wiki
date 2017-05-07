@@ -10,9 +10,9 @@ Don't panic.  There are some tricks to doing this.  Some devices don't like conn
 * Try a different power adapter.  Some cheaper adapters may introduce a lot of noise which can cause issues with the ESP8266.
 * iPhone / iPad with celluar data: You may need to go into Settings - Cellular - scroll to the bottom and disable "Wi-Fi Assist" which may get enabled when it can't connect to the internet while setting up the clock.
 
-# I configured it but all it shows is dashes, or the time is 2:23 AM.
+# I configured it but all it shows is dashes and the clock ID, or the time is 2:23 AM.
 There are several reasons why this can happen, so here is what to check:
-* Did you enter in the right wifi network name AND password?  Remember, both are case-sensitive. If you're not sure, try it again by pressing the button on the back right after you power the clock on.
+* Did you enter in the right wifi network name AND password?  Remember, both are case-sensitive. If you're not sure, try it again by pressing the button on the back right after you power the clock on.  Make sure you check off "Update wifi config" before pressing update. 
 * Is your internet working?
 * Is your clock close enough to the access point?  You can move it closer to see if it helps.  If it does start to work, the web interface shows signal strength. The lower the number the better. 
-* Did you enter in a NTP host that doesn't work, or doesn't resolve?  
+* Did you enter in a NTP host that doesn't work, or doesn't resolve?  0.espclock.pool.ntp.org should work. 
