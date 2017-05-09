@@ -2,9 +2,9 @@
 
 Welcome to the espclock wiki!
 
-[Buy It Now! The Blue Model](http://www.ebay.com/itm/NTP-Clock-/201883081034)
+[Buy It Now! The Blue Model](https://www.tindie.com/products/espclock/espclock-blue/)
 
-[Buy It Now! The White / Clear Model](http://www.ebay.com/itm/-/201883606416)
+[Buy It Now! The White / Clear Model](https://www.tindie.com/products/espclock/espclock-white/)
 
 Here are some features:
 
