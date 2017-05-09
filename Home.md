@@ -33,7 +33,7 @@ Ewald Kendziorra - www.kendziorra.nl for his NTP code that actually gives millis
 
 Schematic:
 
-![schematic](https://cloud.githubusercontent.com/assets/26486146/24323873/a44b2bf2-1152-11e7-837a-2de77dcc0d78.png)
+![schematicpic](https://cloud.githubusercontent.com/assets/26486146/25866851/d62eae5a-34c5-11e7-956d-2fb6067792cf.png)
 
 
 Admin Page:
