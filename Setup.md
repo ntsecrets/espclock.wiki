@@ -1,8 +1,11 @@
 Quick Setup:
 
 Network Setup:
-Out of the box it will load defaults and go into AP mode.  To force AP mode, press the SETUP button within 5 seconds of power on and it will display AP followed by the ID and IP Address.  
+Out of the box it will load defaults and go into USE APP mode.  Using the [espressif esptouch app](https://itunes.apple.com/us/app/espressif-esptouch/id1071176700?mt=8) (also available in Google Play) you can configure its wifi settings while in the USE APP mode.  (Note the app doesn't work with iOS 12 yet, I will update when they fix that.)  This mode lasts for 60 seconds, after which it changes to the AP mode, which you can use any device to configure.  The app will show you the IP address of the clock when done, which you can then use a browser to configure any additional settings (like timezone). You can also get the IP by pressing the rear button at any time.
 
+To force setup mode, press the SETUP button within 5 seconds of power on and it will display USE APP for 60 seconds, then AP followed by the ID and IP Address.  
+
+AP Mode Setup:
 On any computer or phone, connect to the network named ESP-CLOCK-XXXXX where XXXXX is the unique ID for your clock.  It is the same ID shown on the display.  The password is 12345678.  Once you connect, go to http://192.168.4.1 and the admin page will load.
 
 On the admin page, fill in the SSID field with your wifi network name and the PSK field with the password.  If no password, leave blank.  Note the password has a max limit of 64 characters.  While you're there, you can fill in the clock name, in case you have more than one so you can identify the clock. Check off Update Wifi Config and click Update at the bottom.  The page may appear to hang, but you should see your device connect to the wifi network, show the IP it got and then the time. 
