@@ -7,6 +7,8 @@ Welcome to the espclock wiki!
 
 [Buy It Now! The White / Clear Model](https://www.tindie.com/products/espclock/espclock-white/)
 
+[Buy It Now! The Red Clock Model](https://www.tindie.com/products/9637/)
+
 Here are some features:
 
 * Full customization for time zones:  You can change the offset for Daylight savings or Std (or none at all) and when it starts and stops.
